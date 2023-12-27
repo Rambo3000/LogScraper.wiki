@@ -2,6 +2,12 @@ There are different sources from which log data can be acquired. Each source can
 
 ## Obtaining log from a direct url using an HTTP connection
 Using this option is typically used when you have a file location on a server where you want to retrieve your file from. This part can be found in the json section _RuntimeConfig_
+
+This corresponds to this part of the application:
+
+![image](https://github.com/Rambo3000/LogScraper/assets/124398497/5d24aa57-530b-442b-97b3-ed84871dcca2)
+
+
 * _DefaultLogLayoutDescription_: provide the default log layout for this provider as available in one of the log layouts as provided in LogScraperLogLayouts.json
 * _instances_: define one or more instances of runtimes
 * _instances/description_: description as displayed in the application
@@ -10,6 +16,11 @@ Note that authorization is handled within the application itself and does not ne
 
 ## Obtaining log from pods within a kubernetes cluster
 If you have a kubernetes cluster, you can use this log provider type. The upside of using this log provider for kubernetes is that pods will be obtained dynamically when running the program. This part can be found in the json section _kubernetesConfig_
+
+This corresponds to this part of the application:
+
+![image](https://github.com/Rambo3000/LogScraper/assets/124398497/cb5f3b8f-1ac1-4499-afa3-af2706cd2b6b)
+
 * _DefaultLogLayoutDescription_: provide the default log layout for this provider as available in one of the log layouts as provided in LogScraperLogLayouts.json
 * _clusters_: define one or more clusters
 * _clusters/description_: description as displayed in the application
@@ -21,6 +32,12 @@ If you have a kubernetes cluster, you can use this log provider type. The upside
 
 ## Obtain log from a local file
 Using this log provider you can load logs from a local file, typically usefull for filtering and searching the log file.
+
+This corresponds to this part of the application:
+
+![image](https://github.com/Rambo3000/LogScraper/assets/124398497/79b7bf12-c56a-494d-9b3b-2a5dbfc286b2)
+
 * _DefaultLogLayoutDescription_: provide the default log layout for this provider as available in one of the log layouts as provided in LogScraperLogLayouts.json
+
 
 
