@@ -3,9 +3,13 @@ Depending on the setup of the applications log, different logs can be provided i
 This can be configured in the _LogScraperLogLayouts.json_
 
 At the JSON root not _layouts_ multiple layouts can be provided. For each of layout the following fields are available:
+
+## Generic layout configuration
+
 * _description_: description of the layout as shown in the application
 * _dateTimeFormat_: date time format as provided in the log. The LogScraper expects the dateTime to always be the first part of the log. A typical example is: yyyy-MM-dd HH:mm:ss.fff
 
+## Removing metadata criteria
 * _removeMetaDataCriteria_: this section is used by the application to recognize the transition from log metadata and the log content.
 * _removeMetaDataCriteria/startPosition_: position in the line at which the search for the beforePhrase and afterPhrase starts. Typically this can be the length of the datetime at the front of the log
 * _removeMetaDataCriteria/beforePhrase_: string which identifies the beginning of the metadata
