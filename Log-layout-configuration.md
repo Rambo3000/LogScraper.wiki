@@ -2,7 +2,7 @@ Depending on the setup of the applications log, different logs can be provided i
 
 This can be configured in the _LogScraperLogLayouts.json_
 
-At the JSON root not _layouts_ multiple layouts can be provided. For each of layout the following fields are available:
+At the JSON root _layouts_ multiple layouts can be provided. For each of layout the following fields are available:
 
 ## Generic layout configuration
 
