@@ -1,6 +1,6 @@
 There are different sources from which log data can be acquired. Each source can be addressed by a log provider. Each such log provider can be configured in the file LogScraperLogProviders.json.
 
-### Obtaining log from a direct url using an HTTP connection
+## Obtaining log from a direct url using an HTTP connection
 Using this option is typically used when you have a file location on a server where you want to retrieve your file from. This part can be found in the json section _RuntimeConfig_
 * _DefaultLogLayoutDescription_: provide the default log layout for this provider as available in one of the log layouts as provided in LogScraperLogLayouts.json
 * _instances_: define one or more instances of runtimes
@@ -19,7 +19,7 @@ If you have a kubernetes cluster, you can use this log provider type. The upside
 * _clusters/namespace/description_: description as displayed in the application
 * _clusters/namespace/name_: name of the namespace as known in kubernetes
 
-### Obtain log from a local file
+## Obtain log from a local file
 Using this log provider you can load logs from a local file, typically usefull for filtering and searching the log file.
 * _DefaultLogLayoutDescription_: provide the default log layout for this provider as available in one of the log layouts as provided in LogScraperLogLayouts.json
 
