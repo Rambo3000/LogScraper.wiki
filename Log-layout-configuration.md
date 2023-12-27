@@ -18,7 +18,7 @@ At the JSON root not _layouts_ multiple layouts can be provided. For each of lay
 ## Metadata properties
 Metadata properties refer to data which is added to a logline to identify for example a user or server. Typically given in a format like userid="Johnson", for this example the user is the metadata property.
 * _logMetadataProperties_: this section can contain multiple metadata properties.
-* _logMetadataProperties/description: description of the metadata property as shown in the application
+* _logMetadataProperties/description_: description of the metadata property as shown in the application
 * _logMetadataProperties/criteria/startPosition_: position in the line at which the search for the beforePhrase and afterPhrase starts. Typically this can be the length of the datetime at the front of the log
 * _logMetadataProperties/criteria/beforePhrase_: string which identifies the beginning of the metadata property, for example " userid=/"" 
 * _logMetadataProperties/criteria/afterPhrase_: string which identifies the end of the metadata property, for example "/""
