@@ -1,1 +1,1 @@
-Welcome to the LogScraper wiki!
+![image](https://github.com/Rambo3000/LogScraper/assets/124398497/08e95b6c-dd94-4efc-a6d0-6e73a1ca1146)
