@@ -24,9 +24,9 @@ Metadata properties refer to data which is added to a logline to identify for ex
 * _logMetadataProperties/criteria/afterPhrase_: string which identifies the end of the metadata property, for example "/""
 
 ## Log content(body) begin/end filters
-This configuration is used by the application to search for specific strings in the log for which the begin/end filtering can be used. When reading the log the application searches for specific text within the log and sums up a list of found values. For example: The server 10.0.0.1 had a fault
+This configuration is used by the application to search for specific strings in the log for which the begin/end filtering can be used. When reading the log the application searches for specific text within the log and sums up a list of found values. For example: The server 10.0.0.1 had a fault.
 * _logContentBeginEndFilters_: this section can contain multiple begin/end filters.
 * _logContentBeginEndFilters/description_: description of the begin/end filter as shown in the application
 * _logContentBeginEndFilters/criteria/startPosition_: position in the line at which the search for the beforePhrase and afterPhrase starts. Typically this can be the length of the datetime at the front of the log
 * _logContentBeginEndFilters/criteria/beforePhrase_: string which identifies the beginning of the value to search for, for example "The server " 
-* _logContentBeginEndFilters/criteria/afterPhrase_: (optional) string which identifies the end of the metadata property, for example "10.0.0.1"
+* _logContentBeginEndFilters/criteria/afterPhrase_: (optional) string which identifies the end of the metadata property, for example " had a fault"
