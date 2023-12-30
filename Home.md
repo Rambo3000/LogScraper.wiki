@@ -3,7 +3,8 @@
 <h3 align="center">A tool to assist in downloading, concatinating and filtering log files</h3>
 <h4 align="center">for Microsoft Windows only</h4>
 
-![image](https://github.com/Rambo3000/LogScraper/assets/124398497/08e95b6c-dd94-4efc-a6d0-6e73a1ca1146)
+![image](https://github.com/Rambo3000/LogScraper/assets/124398497/e606e014-5f1c-4372-a2fa-e90bd7ece93e)
+
 
 ## Download
 | Latest release                                                                                                        |
