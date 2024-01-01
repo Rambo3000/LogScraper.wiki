@@ -17,5 +17,3 @@ LogScraper is a powerful tool designed exclusively for Microsoft Windows. It fac
 - Fully configurable with a single standalone executable
 - Mini controls for easy navigation and on-demand log downloads
 - Secure credential storage in Windows Credentials store (accessible through Credential Manager)
-
-Explore LogScraper's capabilities to simplify the analysis of large log files. Happy logging!
