@@ -1,7 +1,9 @@
 # LogScraper
-LogScraper is a powerful tool designed exclusively for Microsoft Windows. It facilitates the download, concatenation, and filtering of log files.
+LogScraper facilitates the download, concatenation, and filtering of log files.
 
 ![image](https://github.com/Rambo3000/LogScraper/assets/124398497/13c486e8-8262-4f63-b78b-6cbbe833c793)
+
+For Microsoft Windows only
 
 ## Download
 [![Latest Release](https://img.shields.io/badge/master-latest-green.svg)](https://github.com/Rambo3000/LogScraper/releases/latest)
