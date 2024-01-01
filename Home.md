@@ -14,6 +14,6 @@ LogScraper facilitates the download, concatenation, and filtering of log files. 
 - Select first and last log lines for display
 - Search through log lines
 - Export logs for further analysis with tools like Notepad++
-- Fully configurable with a single standalone executable
+- Fully configurable with a single standalone executable, no installer or .Net framework required
 - Mini controls for easy navigation and on-demand log downloads
 - Secure credential storage in Windows Credentials store (accessible through Credential Manager)
